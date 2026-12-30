@@ -214,10 +214,8 @@ h1 span {
     margin-top:34px
 }
 .shot {
-    aspect-ratio:4/3;
     border-radius:6px 34px;
     background:linear-gradient(135deg,#0754c4,var(--sky));
-    padding:12% 12% 0;
     overflow:hidden;
     margin-bottom:14px
 }
@@ -399,3 +397,14 @@ footer {
         transition:none!important
     }
 }
+
+.why{list-style:none;padding:0}
+.why li{display:flex;gap:10px;align-items:center;margin:10px 0}
+.why .ic{width:20px;height:20px;flex-shrink:0}
+.packs{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:24px;margin-top:32px}
+.pack{display:flex;flex-direction:column;padding:28px;border:1px solid #0668e133;border-radius:16px}
+.pack ul{flex:1;padding-left:20px;line-height:2}
+.pack .btn{align-self:flex-start}
+
+.work a{display:block;color:inherit;text-decoration:none}
+.work .shot img{display:block;width:100%;aspect-ratio:16/10;object-fit:cover;object-position:top;border-radius:8px}

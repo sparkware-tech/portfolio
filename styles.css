@@ -408,3 +408,16 @@ footer {
 
 .work a{display:block;color:inherit;text-decoration:none}
 .work .shot img{display:block;width:100%;aspect-ratio:16/10;object-fit:cover;object-position:top;border-radius:8px}
+
+#menu-btn{display:none;width:44px;height:44px;padding:10px;background:none;border:0;cursor:pointer}
+#menu-btn span{display:block;height:3px;margin:4px 0;border-radius:3px;background:var(--ink);transition:transform .25s,opacity .25s}
+#menu-btn[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+#menu-btn[aria-expanded="true"] span:nth-child(2){opacity:0}
+#menu-btn[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+
+@media(max-width:800px){
+  #menu-btn{display:block}
+  nav ul{display:none;width:100%;flex-direction:column;gap:0;padding-bottom:10px}
+  nav ul.open{display:flex}
+  nav ul a{display:block;padding:12px 4px;border-top:1px solid var(--line)}
+}
